@@ -1,0 +1,40 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <RootNamespace>Taschenrechner_Oberfläche</RootNamespace>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="382f1f66b4162d4d2a364e41d5d14885.jpg" />
+    <None Remove="74f9eddf471852af673b7c68a405ad4b5639ab14ebfe6ffa79a79fb7db88bbdb-removebg-preview.png" />
+    <None Remove="f1b960973a508c052b6675b637100d2c-removebg-preview.png" />
+    <None Remove="f1b960973a508c052b6675b637100d2c-removebg.png" />
+    <None Remove="f1b960973a508c052b6675b637100d2c.jpg" />
+    <None Remove="flower-removebg-preview.png" />
+    <None Remove="istockphoto-1405686772-612x612.jpg" />
+    <None Remove="light-violet-heart-hi.png" />
+    <None Remove="png-transparent-butterfly-cartoon-cartoon-butterfly-design-cartoon-character-purple-brush-footed-butterfly-removebg-preview.png" />
+    <None Remove="purple-love-heart-illustration-white-background_920781-7934.jpg" />
+    <None Remove="Star-removebg-preview.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="382f1f66b4162d4d2a364e41d5d14885.jpg" />
+    <Resource Include="74f9eddf471852af673b7c68a405ad4b5639ab14ebfe6ffa79a79fb7db88bbdb-removebg-preview.png" />
+    <Resource Include="f1b960973a508c052b6675b637100d2c-removebg-preview.png" />
+    <Resource Include="f1b960973a508c052b6675b637100d2c-removebg.png" />
+    <Resource Include="f1b960973a508c052b6675b637100d2c.jpg" />
+    <Resource Include="flower-removebg-preview.png" />
+    <Resource Include="istockphoto-1405686772-612x612.jpg" />
+    <Resource Include="light-violet-heart-hi.png" />
+    <Resource Include="png-transparent-butterfly-cartoon-cartoon-butterfly-design-cartoon-character-purple-brush-footed-butterfly-removebg-preview.png" />
+    <Resource Include="purple-love-heart-illustration-white-background_920781-7934.jpg" />
+    <Resource Include="Star-removebg-preview.png" />
+  </ItemGroup>
+
+</Project>
